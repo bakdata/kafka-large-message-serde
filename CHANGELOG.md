@@ -2,6 +2,27 @@
 
 All notable changes to this project will be documented in this file.
 
+## [5.1.0](https://github.com/bakdata/kafka-large-message-serde/tree/5.1.0) - 2026-12-18
+### What's changed
+
+* Bump com.azure:azure-storage-blob from 12.36.0 to 12.37.2 by @dependabot[bot] in [#237](https://github.com/bakdata/kafka-large-message-serde/pull/237)
+
+* Bump the "build" group with 2 updates across multiple ecosystems by @dependabot[bot] in [#238](https://github.com/bakdata/kafka-large-message-serde/pull/238)
+
+* Bump com.google.guava:guava from 33.7.2-jre to 33.8.0-jre by @dependabot[bot] in [#235](https://github.com/bakdata/kafka-large-message-serde/pull/235)
+
+* Bump aws from 2.54.3 to 2.59.8 by @dependabot[bot] in [#236](https://github.com/bakdata/kafka-large-message-serde/pull/236)
+
+* Bump the google-cloud group across 1 directory with 2 updates by @dependabot[bot] in [#234](https://github.com/bakdata/kafka-large-message-serde/pull/234)
+
+* Support Azure credential chain with a configurable endpoint by @ksawerykarwacki in [#240](https://github.com/bakdata/kafka-large-message-serde/pull/240)
+
+
+### New Contributors
+* @ksawerykarwacki made their first contribution in [#240](https://github.com/bakdata/kafka-large-message-serde/pull/240)
+
+**Full Changelog**: https://github.com/bakdata/kafka-large-message-serde/compare/5.0.0...5.1.0
+
 ## [5.0.0](https://github.com/bakdata/kafka-large-message-serde/tree/5.0.0) - 2026-11-20
 ### What's changed
 
