@@ -191,9 +191,16 @@ To store large messages on Azure Blob Storage, add the module `large-message-azu
 The following options are available:
 
 ``large.message.abs.connection.string``
-  Azure connection string for connection to blob storage. Leave empty if Azure credential provider chain should be used.
+  Azure connection string for connection to blob storage. Leave empty and set ``large.message.abs.endpoint`` if the Azure credential provider chain should be used.
 
   * Type: password
+  * Default: ""
+  * Importance: low
+
+``large.message.abs.endpoint``
+  Azure Blob Storage endpoint, e.g. ``https://<account>.blob.core.windows.net``. Used together with the Azure credential provider chain (``DefaultAzureCredential``: workload identity, managed identity, environment, Azure CLI) when no connection string is set. Ignored if a connection string is set.
+
+  * Type: string
   * Default: ""
   * Importance: low
 

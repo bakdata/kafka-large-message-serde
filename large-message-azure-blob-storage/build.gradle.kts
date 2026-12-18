@@ -10,6 +10,7 @@ dependencies {
 
     api(project(":large-message-core"))
     api(libs.azure.storage.blob)
+    implementation(libs.azure.identity)
 
     testRuntimeOnly(libs.junit.platform.launcher)
     testImplementation(libs.junit.jupiter)
